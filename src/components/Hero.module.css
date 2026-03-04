@@ -1,0 +1,69 @@
+.hero {
+  text-align: center;
+  padding: 50px 20px 10px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--accent);
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  padding: 8px 20px;
+  border-radius: 30px;
+  background: rgba(0, 212, 255, 0.05);
+  margin-bottom: 22px;
+  animation: fadeDown 0.7s ease both;
+  letter-spacing: 2px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 1.5s infinite;
+}
+
+.title {
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -2.5px;
+  margin-bottom: 12px;
+  animation: fadeUp 0.8s ease 0.15s both;
+}
+
+.line1 {
+  display: block;
+  color: var(--text);
+}
+
+.line2 {
+  display: block;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 50%, var(--accent3) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite, fadeUp 0.8s ease 0.25s both;
+}
+
+.sub {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.82rem;
+  color: var(--muted);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  animation: fadeUp 0.8s ease 0.35s both;
+}
+
+.exp {
+  font-size: 0.82rem;
+  color: var(--accent3);
+  font-family: 'Space Mono', monospace;
+  animation: fadeUp 0.8s ease 0.45s both;
+}
